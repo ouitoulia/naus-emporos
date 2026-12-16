@@ -107,7 +107,7 @@ RUN apk del autoconf gcc make libc-dev $PHPIZE_DEPS
 COPY --from=composer:2 /usr/bin/composer /usr/local/bin/
 
 # https://github.com/ouitoulia/diagraphe/releases
-ENV OUITOULIA_VERSION=11.5.0
+ENV OUITOULIA_VERSION=11.5.1
 
 # https://github.com/docker-library/drupal/pull/259
 # https://github.com/moby/buildkit/issues/4503
